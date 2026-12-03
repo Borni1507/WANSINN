@@ -10,7 +10,7 @@ through the same WANSINN interface and logic.
 Current hardware support includes MikroTik and GL.iNet/OpenWrt-based
 testing.
 
-> **Current release:** v1.2.0-2
+> **Current release:** v1.3.1
 >
 > **Project status:** WANSINN is still under active development. Expect
 > changes, rough edges, and the occasional router-related adventure.
