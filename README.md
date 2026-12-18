@@ -14,6 +14,7 @@ testing.
 >
 > **Project status:** WANSINN is still under active development. Expect
 > changes, rough edges, and the occasional router-related adventure.
+> Although, that has gotten better.
 
 ## Updating WANSINN v1.x
 
