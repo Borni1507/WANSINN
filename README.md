@@ -196,6 +196,24 @@ See [LICENSE](LICENSE) for the full license text.
 Third-party components and dependencies remain subject to their
 respective licenses.
 
+## Official project and forks
+
+The official WANSINN project is maintained at
+[github.com/Borni1507/WANSINN](https://github.com/Borni1507/WANSINN).
+The official project website is [wansinn.com](https://wansinn.com).
+
+Forks, modifications, and redistribution are welcome under
+GPL-3.0-or-later. When distributing modified versions, clearly identify
+them as modified and include a relevant date, as required by section 5
+of the GPLv3.
+
+Please do not present unofficial forks or modified builds as official
+WANSINN releases or imply that they are maintained or endorsed by the
+original project. You are welcome to identify WANSINN as the upstream
+project.
+
+This notice does not change or add restrictions to the GPL license.
+
 ------------------------------------------------------------------------
 
 **Developed with AI. Tested on real hardware.**
